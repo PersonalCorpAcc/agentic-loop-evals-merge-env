@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/implement/check-implement-eligibility/find-existing-change.sh. Profile digest: 7cc2a357f2ff. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/implement/check-implement-eligibility/find-existing-change.sh. Profile digest: b6c2da4bfd62. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Does this issue already have a change from this loop that a new implement would duplicate?
 # Writes `open=true|false` to GITHUB_OUTPUT.
