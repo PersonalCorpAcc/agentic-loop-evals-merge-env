@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/belt/sweeps/open-pushed-change.sh. Profile digest: 33c9ebf01ca2. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/belt/sweeps/open-pushed-change.sh. Profile digest: 7cc2a357f2ff. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Work the agent pushed but no pull request carries (feature 009 FR-016). Implement pushes its
 # branch and asks for the pull request in one safe output; when the second half fails, the branch

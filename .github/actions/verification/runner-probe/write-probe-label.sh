@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/verification/runner-probe/write-probe-label.sh. Profile digest: 33c9ebf01ca2. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/verification/runner-probe/write-probe-label.sh. Profile digest: 7cc2a357f2ff. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The runner probe's label write (FR-059, 001 T139): one write with the App's token, the write
 # every route makes first, so an App that is not installed here, or is installed without
